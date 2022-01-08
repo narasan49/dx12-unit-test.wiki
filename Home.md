@@ -5,3 +5,5 @@
 Projectのリスト間移動の自動化  
 - https://github.community/t/feature-request-allow-to-add-projects-to-the-issue-template/1789  
 Issue templateにデフォルトのProjectsを設定する方法  
+- https://docs.github.com/ja/actions/learn-github-actions/contexts  
+GitHub Actionsのリファレンス
